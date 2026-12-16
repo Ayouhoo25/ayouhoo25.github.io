@@ -21,7 +21,8 @@
 <header class="hero">
   <nav class="topbar" aria-label="Navigation principale">
     <a href="#top" class="brand">A. Errajifi</a>
-    <div class="topbar-links">
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuLinks">Menu</button>
+    <div class="topbar-links" id="menuLinks">
       <a href="#terrain">Terrain</a>
       <a href="#projets">Projets</a>
       <a href="#competences">Compétences</a>
@@ -36,6 +37,7 @@
         Technicien réseaux et télécoms en alternance chez Orange Business.
         Étudiant en BUT R&amp;T, parcours pilotage de projet, à Montbéliard.
       </p>
+      <p class="hero-search">Je cherche un Master en alternance pour septembre 2027.</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="cv-ayoub-errajifi.pdf" download>Télécharger mon CV</a>
         <a class="btn btn-line" href="https://www.linkedin.com/in/ayoub-errajifi-2337a435a/" target="_blank" rel="noopener">LinkedIn</a>
@@ -105,7 +107,7 @@
         À côté, je joue au foot depuis mes 5 ans et j'ai encadré des jeunes en tant que bénévole.
         Je monte aussi mes PC et je passe pas mal de temps sous Linux.
       </p>
-      <p class="langs">Français, italien, arabe, anglais.</p>
+      <p class="langs">Français, italien et arabe : bilingue.<br>Anglais : B2.</p>
     </div>
   </section>
 
@@ -189,7 +191,7 @@
       <h3>Autoconsommation solaire avec FreeSun</h3>
       <div class="project-text">
         <p>Proposer une solution d'autoconsommation photovoltaïque, d'abord pour un particulier puis pour un collectif de foyers, avec stockage du surplus en batteries et partage entre membres. Suivi en agile sous Taiga.</p>
-        <p class="role">Mon rôle : tout l'administratif et le juridique (démarches, Cerfa, déclaration Enedis, contrats, assurances, étude juridique en français et en anglais).</p>
+        <p class="role">Mon rôle : prise en charge des volets administratifs et juridiques (démarches, Cerfa, déclaration Enedis, contrats, assurances, étude juridique en français et en anglais).</p>
       </div>
       <p class="project-kind">Projet pilotage, en équipe</p>
     </article>
@@ -227,7 +229,7 @@
      ========================================================= -->
 <footer class="contact" id="contact">
   <h2>On en parle ?</h2>
-  <p class="contact-lead">Je cherche un Master en alternance pour la rentrée 2027. Écrivez-moi, je réponds vite.</p>
+  <p class="contact-lead">Je cherche un Master en alternance pour septembre 2027. Écrivez-moi, je réponds vite.</p>
   <a class="contact-mail" href="mailto:errajifiayoub1@gmail.com">errajifiayoub1@gmail.com</a>
   <ul class="contact-links">
     <li><a href="https://www.linkedin.com/in/ayoub-errajifi-2337a435a/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -238,5 +240,20 @@
   <p class="colophon">Site fait à la main en HTML et CSS, hébergé sur GitHub Pages.</p>
 </footer>
 
+<script>
+  // Menu mobile : ouvre / ferme la liste des liens
+  const menuBtn = document.getElementById('menuBtn');
+  const menuLinks = document.getElementById('menuLinks');
+  menuBtn.addEventListener('click', () => {
+    const open = menuLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? 'Fermer' : 'Menu';
+  });
+  menuLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menuLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', false);
+    menuBtn.textContent = 'Menu';
+  }));
+</script>
 </body>
 </html>
