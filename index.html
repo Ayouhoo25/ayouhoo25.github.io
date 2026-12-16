@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayoub Errajifi | Technicien Réseaux & Télécoms</title>
+  <meta name="description" content="Portfolio d'Ayoub Errajifi, étudiant en BUT Réseaux & Télécommunications (parcours Pilotage de Projet) et alternant technicien chez Orange Business.">
+
+  <!-- Polices Google (Inter pour le texte, Space Grotesk pour les titres) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== BARRE DE NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#accueil" class="logo">Ayoub<span>.</span></a>
+
+      <!-- Bouton menu (visible seulement sur mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#apropos">À propos</a>
+        <a href="#experience">Expérience</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 1. HERO / ACCROCHE ===================== -->
+    <section class="hero" id="accueil">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-hello">Bonjour, je suis</p>
+          <h1>Ayoub Errajifi</h1>
+          <h2 class="hero-title">Technicien Réseaux &amp; Télécoms <span class="sep">|</span> Alternant Orange Business</h2>
+          <p class="hero-sub">
+            Étudiant en BUT Réseaux &amp; Télécommunications (parcours PilPro – Pilotage de Projet) à Montbéliard.
+            Passionné par l'infrastructure réseau, la gestion de projet et ouvert à l'international.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <!-- Mets ton CV dans le même dossier que index.html avec ce nom exact -->
+            <a href="cv-ayoub-errajifi.pdf" class="btn btn-outline" download>Télécharger mon CV</a>
+            <!-- Remplace # par l'adresse de ton profil LinkedIn -->
+            <a href="https://www.linkedin.com/in/ayoub-errajifi-2337a435a/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <!--
+          PHOTO : pour mettre ta photo, remplace le <div class="avatar">...</div> par :
+          <img src="images/photo.jpg" alt="Photo d'Ayoub Errajifi" class="avatar">
+        -->
+        <div class="hero-visual">
+          <div class="avatar">AE</div>
+          <div class="hero-badge">📍 Lons-le-Saunier · Montbéliard</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. À PROPOS ===================== -->
+    <section class="section" id="apropos">
+      <div class="container">
+        <p class="section-tag">01 · À propos</p>
+        <h2 class="section-title">Qui je suis</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Je suis né en Italie, je suis arrivé en France à 8 ans, et je reste très attaché à mes racines marocaines,
+              surtout à <strong>Marrakech</strong>, ma ville de cœur. Grandir entre trois cultures m'a appris à m'adapter vite
+              et à parler quatre langues : français, italien, arabe et anglais. C'est aussi ce qui me donne envie
+              de travailler un jour à l'international.
+            </p>
+            <p>
+              Après un bac Maths/NSI et une première année en Licence Maths-Informatique, j'ai voulu quelque chose
+              de plus concret : je me suis réorienté en <strong>BUT R&amp;T</strong>. Aujourd'hui, en parcours Pilotage de Projet
+              et en alternance chez <strong>Orange Business</strong>, je travaille autant sur le terrain que sur l'organisation
+              des projets. Mon objectif : continuer en <strong>Master en alternance</strong> pour piloter des projets plus importants.
+            </p>
+            <p>
+              En dehors du travail, je joue au <strong>football</strong> depuis mes 5 ans. C'est ce qui m'a appris l'esprit d'équipe
+              et à ne rien lâcher. J'ai aussi été bénévole dans un club, à encadrer des jeunes et à organiser des activités. J'aime aussi l'informatique au sens large : monter des PC, bidouiller sous Linux
+              (et un peu de jeux vidéo).
+            </p>
+          </div>
+
+          <div class="about-facts reveal">
+            <div class="fact"><span class="fact-icon">🌍</span><div><strong>4 langues</strong><span>Français · Italien · Arabe · Anglais</span></div></div>
+            <div class="fact"><span class="fact-icon">🎓</span><div><strong>BUT R&amp;T – PilPro</strong><span>IUT Nord Franche-Comté, Montbéliard</span></div></div>
+            <div class="fact"><span class="fact-icon">📡</span><div><strong>Alternant</strong><span>Orange Business · 2025 – 2027</span></div></div>
+            <div class="fact"><span class="fact-icon">⚽</span><div><strong>Football</strong><span>Depuis mes 5 ans</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. EXPÉRIENCE & HABILITATIONS ===================== -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <p class="section-tag">02 · Expérience</p>
+        <h2 class="section-title">Mon expérience</h2>
+
+        <div class="exp-grid">
+          <!-- Carte expérience -->
+          <article class="card exp-card reveal">
+            <div class="exp-head">
+              <div>
+                <h3>Orange Business Services</h3>
+                <p class="exp-role">Alternant Technicien Entreprise et Réseau Structurant</p>
+              </div>
+              <div class="exp-meta">
+                <span class="pill">2025 – 2027</span>
+                <span class="exp-place">Lons-le-Saunier</span>
+              </div>
+            </div>
+
+            <ul class="exp-list">
+              <li><strong>Fibre optique :</strong> déploiement et qualification FTTH/FTTO, soudure Fujikura, réflectométrie OTDR, tests VIAVI/VeEX.</li>
+              <li><strong>Téléphonie d'entreprise :</strong> VoIP (Connect Pro), SVI, PABX.</li>
+              <li><strong>Configuration d'équipements :</strong> Cisco, Alcatel-Lucent, Stormshield, Huawei, Nokia.</li>
+            </ul>
+          </article>
+
+          <!-- Encart habilitations -->
+          <aside class="card habil-card reveal">
+            <h3>Certifications &amp; Habilitations</h3>
+            <ul class="habil-list">
+              <li><span>🌐</span> CCNA – Cisco (réseaux &amp; infrastructures)</li>
+              <li><span>🛡️</span> MOOC ANSSI – Sécurité numérique</li>
+              <li><span>⚡</span> Habilitation électrique (B0)</li>
+              <li><span>🏗️</span> Formation conduite de nacelle (PEMP)</li>
+              <li><span>🚗</span> Permis B</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PROJETS ===================== -->
+    <section class="section" id="projets">
+      <div class="container">
+        <p class="section-tag">03 · Projets</p>
+        <h2 class="section-title">Mes projets</h2>
+
+        <!--
+          IMAGES DES PROJETS : chaque carte a un emplacement <div class="project-img">.
+          Pour mettre un vrai schéma/capture, remplace le contenu du div par :
+          <img src="images/nom-du-fichier.png" alt="Description de l'image">
+        -->
+        <div class="projects-grid">
+
+          <!-- Projet 1 -->
+          <article class="card project-card reveal">
+            <div class="project-img"><span>🖧</span><small>Schéma réseau à venir</small></div>
+            <div class="project-body">
+              <h3>Infrastructure Réseau &amp; Cybersécurité Multi-sites <span class="muted">(Beerok50)</span></h3>
+              <p>Conception et déploiement complet sous GNS3 : VLANs, RSTP, OSPF, MP-BGP/VRF, pare-feu pfSense, Active Directory, DNS/DHCP, RADIUS, Root CA et Nextcloud conteneurisé.</p>
+              <p class="project-role"><strong>Mon rôle :</strong> pilotage du projet (planning, jalons, RETEX) et participation à la configuration réseau et sécurité.</p>
+              <div class="tags">
+                <span>GNS3</span><span>OSPF</span><span>MP-BGP/VRF</span><span>pfSense</span><span>Active Directory</span><span>RADIUS</span><span>Docker</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="card project-card reveal">
+            <div class="project-img"><span>☎️</span><small>Photo / schéma à venir</small></div>
+            <div class="project-body">
+              <h3>Déploiement VoIP &amp; SVI <span class="muted">(collectivité locale)</span></h3>
+              <p>Mise en place d'une solution de téléphonie professionnelle Connect Pro et configuration du Serveur Vocal Interactif (SVI) pour une mairie, dans le cadre de mon alternance chez Orange Business.</p>
+              <p class="project-role"><strong>Mon rôle :</strong> installation sur site, configuration du SVI et mise en service avec le client.</p>
+              <div class="tags">
+                <span>VoIP</span><span>Connect Pro</span><span>SVI</span><span>Terrain</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="card project-card reveal">
+            <div class="project-img"><span>🛡️</span><small>Architecture à venir</small></div>
+            <div class="project-body">
+              <h3>Réponse à Appel d'Offres Cybersécurité <span class="muted">(Projet PilPro)</span></h3>
+              <p>Pilotage de projet et soutenance commerciale et technique pour sécuriser une entreprise : architecture Stormshield SN910 et services managés sur 5 ans.</p>
+              <p class="project-role"><strong>Mon rôle :</strong> chef de projet, construction de l'offre et soutenance devant le client.</p>
+              <div class="tags">
+                <span>Pilotage de projet</span><span>Stormshield SN910</span><span>Appel d'offres</span><span>Soutenance</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 4 -->
+          <article class="card project-card reveal">
+            <div class="project-img"><span>☀️</span><small>Visuel du projet à venir</small></div>
+            <div class="project-body">
+              <h3>Autoconsommation Photovoltaïque <span class="muted">(FreeSun – Projet PilPro)</span></h3>
+              <p>Projet technico-commercial : proposer une solution d'autoconsommation solaire, d'abord pour un particulier puis en collectif (association de plusieurs foyers), avec stockage du surplus en batteries et partage dans le collectif.</p>
+              <p class="project-role"><strong>Mon rôle :</strong> toute la partie administrative et juridique (démarches, Cerfa, déclaration à Enedis, contrats, assurances, étude juridique en français et en anglais).</p>
+              <div class="tags">
+                <span>Pilotage de projet</span><span>Agile</span><span>Taiga</span><span>Gestion des risques</span><span>Juridique</span><span>Avant-vente</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. COMPÉTENCES ===================== -->
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <p class="section-tag">04 · Compétences</p>
+        <h2 class="section-title">Mes compétences</h2>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <div class="skill-icon">📡</div>
+            <h3>Réseaux &amp; Télécoms</h3>
+            <div class="tags">
+              <span>OSPF</span><span>BGP</span><span>VLAN</span><span>RSTP</span><span>FTTH / FTTO</span><span>OTDR</span><span>VoIP</span><span>Connect Pro</span><span>SVI</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-icon">🔐</div>
+            <h3>Systèmes &amp; Sécurité</h3>
+            <div class="tags">
+              <span>Cisco</span><span>Stormshield</span><span>pfSense</span><span>Alcatel-Lucent</span><span>Linux (Debian)</span><span>Windows Server</span><span>AD / DNS / DHCP</span><span>Docker</span><span>Wireshark</span><span>GNS3</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-icon">📋</div>
+            <h3>Pilotage de projet</h3>
+            <div class="tags">
+              <span>Agile</span><span>Gantt</span><span>Trello</span><span>Taiga</span><span>Gestion des risques</span><span>Appel d'offres</span><span>Relation client</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-icon">💻</div>
+            <h3>Développement &amp; Langues</h3>
+            <div class="tags">
+              <span>Python</span><span>C++</span><span>HTML/CSS</span><span>JavaScript</span><span>PHP</span><span>SQL / NoSQL</span><span>Git</span>
+            </div>
+            <div class="tags tags-lang">
+              <span>🇫🇷 Français</span><span>🇮🇹 Italien</span><span>🇲🇦 Arabe</span><span>🇬🇧 Anglais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="section-tag">05 · Contact</p>
+        <h2 class="section-title">Travaillons ensemble</h2>
+        <p class="contact-intro">
+          Je cherche à continuer en Master en alternance. Une question, une opportunité ou juste envie d'échanger ?
+          Écris-moi, je réponds vite.
+        </p>
+
+        <div class="contact-grid">
+          <!-- Remplace l'adresse dans href="mailto:..." ET dans le texte -->
+          <a class="card contact-card" href="mailto:errajifiayoub1@gmail.com">
+            <span class="contact-icon">✉️</span>
+            <strong>Email</strong>
+            <span>errajifiayoub1@gmail.com</span>
+          </a>
+          <!-- Remplace # par le lien de ton profil LinkedIn -->
+          <a class="card contact-card" href="https://www.linkedin.com/in/ayoub-errajifi-2337a435a/" target="_blank" rel="noopener">
+            <span class="contact-icon">in</span>
+            <strong>LinkedIn</strong>
+            <span>Voir mon profil</span>
+          </a>
+          <!-- Remplace # par le lien de ton profil GitHub -->
+          <a class="card contact-card" href="https://github.com/Ayouhoo25" target="_blank" rel="noopener">
+            <span class="contact-icon">&lt;/&gt;</span>
+            <strong>GitHub</strong>
+            <span>Voir mes dépôts</span>
+          </a>
+          <div class="card contact-card">
+            <span class="contact-icon">📍</span>
+            <strong>Localisation</strong>
+            <span>Lons-le-Saunier / Montbéliard<br>Mobilité nationale &amp; internationale</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ayoub Errajifi · Fait main en HTML &amp; CSS</p>
+    </div>
+  </footer>
+
+  <!-- ===================== PETIT JAVASCRIPT ===================== -->
+  <script>
+    // Année automatique dans le pied de page
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menu mobile : ouvrir / fermer
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+    // Ferme le menu quand on clique sur un lien
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded', false);
+    }));
+
+    // Ombre sur la barre de navigation quand on descend
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Animation d'apparition au défilement
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
